@@ -1,0 +1,45 @@
+body {
+  background-color: rgb(104, 57, 57);
+  /* Use a system font, if none are available use an available sans-sarif */
+  font-family: monospace;
+  margin: 0;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  display: flex;
+
+  height: 100vh;
+  text-align: center;
+
+}
+
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 550px;
+
+
+}
+
+.sqr {
+  width: 30%;
+  aspect-ratio: 1/1;
+  border: 3px solid rgb(255, 170, 184);
+  font-size: 110px;
+  justify-content: center;
+  align-items: center;
+  display: flex; 
+
+}
+
+h1 {
+  text-align: center;
+}
+
+button {
+  margin-top: 20px;
+  background-color: rgb(244, 126, 163);
+  font-family: cursive;
+  text-align: center;
+}
